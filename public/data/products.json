@@ -1,0 +1,34 @@
+[
+  {
+    "id": "1",
+    "name": "Camisa de Hilo - Camel",
+    "price": 41832,
+    "category": "camisas",
+    "description": "Camisa de Hilo - Urbana",
+    "imageUrl": "/images/camisa-hilo-camel.jpg"
+  },
+  {
+    "id": "2",
+    "name": "Camisa leñadora - Pilú NB CP",
+    "price": 32590,
+    "category": "camisas",
+    "description": "Camisa Leñadora hecho a base de Algodón Poliéster",
+    "imageUrl": "/images/camisa-leñadora-pilu-nb.jpg"
+  },
+  {
+    "id": "3",
+    "name": "Baggy Cargo Atenas - Verde",
+    "category": "pantalones",
+    "price": 38940,
+    "description": "Joggin Baggy de Algodón Peinado con Frisa",
+    "imageUrl": "/images/baggy-cargo-atenas-verde.jpg"
+  },
+  {
+    "id": "4",
+    "name": "Buzo Essential",
+    "category": "buzos",
+    "price": 35420,
+    "description": "Buzo Essential Frisado - Talle Unico",
+    "imageUrl": "/images/buzo-essential.jpg"
+  }
+]
